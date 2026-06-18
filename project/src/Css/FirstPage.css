@@ -1,0 +1,91 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Full screen background */
+.container {
+  height: 100vh;
+  width: 100%;
+
+  background-image: url("/school.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  /* overlay effect */
+  position: relative;
+}
+
+/* Dark overlay for readability */
+.container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  height: 100%;
+  width: 100%;
+
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 0;
+}
+
+/* Content above overlay */
+.container h1,
+.container ul {
+  position: relative;
+  z-index: 1;
+}
+
+/* Heading style */
+.container h1 {
+  color: #fff;
+  font-size: 50px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Menu list */
+.container ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+/* Links style */
+.container ul li a {
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 18px;
+
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.container ul li a:hover {
+  background: #fff;
+  color: #333;
+  transform: scale(1.1);
+}
+
+/* Active link */
+.container ul li a.active {
+  background: #ff9800;
+  color: white;
+}

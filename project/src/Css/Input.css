@@ -1,0 +1,33 @@
+/* wrapper */
+.main_bx {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+/* input field */
+.input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 14px;
+  border: 1px solid #cbd5e1; /* gray */
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+/* focus effect */
+.input:focus {
+  border-color: #3b82f6; /* blue */
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+/* placeholder */
+.input::placeholder {
+  color: #94a3b8;
+}
+
+/* disabled (optional) */
+.input:disabled {
+  background-color: #f1f5f9;
+  cursor: not-allowed;
+}
